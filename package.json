@@ -1,0 +1,15 @@
+{
+  "name": "adplug",
+  "version": "1.0.0",
+  "description": "Compare Google, Meta, LinkedIn, Microsoft and Reddit Ads side by side and see where budget works hardest. For agencies and in-house teams. Every change stays a preview until you approve it.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://adplug.app/integrations",
+  "keywords": [
+    "adplug",
+    "google-ads",
+    "meta-ads",
+    "linkedin-ads",
+    "microsoft-ads"
+  ]
+}

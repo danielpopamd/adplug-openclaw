@@ -1,0 +1,18 @@
+{
+  "id": "adplug",
+  "name": "AdPlug: Google, Meta, LinkedIn, Microsoft and Reddit Ads",
+  "description": "Compare Google, Meta, LinkedIn, Microsoft and Reddit Ads side by side and see where budget works hardest. For agencies and in-house teams. Every change stays a preview until you approve it.",
+  "version": "1.0.0",
+  "categories": [
+    "sales-marketing"
+  ],
+  "recommendedPrompts": [
+    "Check tracking, wasted spend and tired ads across my ad platforms, last 30 days. Which five problems cost me the most?",
+    "Where would next month's budget work hardest across my ad platforms? Preview the moves, but don't apply them.",
+    "Write last month's client report across every platform: results against the month before, why they moved and what's next."
+  ],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false
+  }
+}

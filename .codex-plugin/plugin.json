@@ -1,0 +1,37 @@
+{
+  "name": "adplug",
+  "version": "1.0.0",
+  "description": "Compare Google, Meta, LinkedIn, Microsoft and Reddit Ads side by side and see where budget works hardest. For agencies and in-house teams. Every change stays a preview until you approve it.",
+  "author": {
+    "name": "AdPlug",
+    "url": "https://adplug.app"
+  },
+  "homepage": "https://adplug.app/integrations",
+  "license": "MIT",
+  "keywords": [
+    "adplug",
+    "google-ads",
+    "meta-ads",
+    "linkedin-ads",
+    "microsoft-ads"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "AdPlug: Google, Meta, LinkedIn, Microsoft and Reddit Ads",
+    "shortDescription": "Compare Google, Meta, LinkedIn, Microsoft and Reddit Ads side by side and see where budget works hardest. For agencies and in-house teams. Every change stays a preview until you approve it.",
+    "longDescription": "Run Google Ads, Meta Ads, LinkedIn Ads, Microsoft Ads and Reddit Ads from one chat. Start the day with a check that only raises alarms, compare an offer or audience on each platform, and forward one weekly or monthly report to your client or boss. When budget moves, one platform goes down before another goes up, and only after your yes.",
+    "developerName": "AdPlug",
+    "category": "Marketing",
+    "websiteURL": "https://adplug.app/integrations",
+    "privacyPolicyURL": "https://adplug.app/privacy",
+    "termsOfServiceURL": "https://adplug.app/terms",
+    "defaultPrompt": [
+      "Check tracking, wasted spend and tired ads across my ad platforms, last 30 days. Which five problems cost me the most?",
+      "Where would next month's budget work hardest across my ad platforms? Preview the moves, but don't apply them.",
+      "Write last month's client report across every platform: results against the month before, why they moved and what's next."
+    ],
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png"
+  }
+}

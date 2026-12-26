@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "adplug-plugin": {
+      "type": "http",
+      "url": "https://api.adplug.app/mcp",
+      "auth": "oauth"
+    }
+  }
+}
